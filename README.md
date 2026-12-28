@@ -43,6 +43,11 @@ Estou em busca da minha próxima missão como **Desenvolvedora Front-end ou Full
 
 🧘 **Treinamento Jedi em andamento:** testes automatizados (Vitest, Testing Library, Playwright) e Next.js.
 
+## 🎓 Formação e cursos
+
+- **Engenharia de Software**, Unime (2022–2025)
+- **Fundamentos de Arquitetura de Sistemas** (dez/2026)
+
 ## 📡 Comunicação com a base
 
 <p align="center">
